@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-teal-900 text-white">
+    <header class="text-center p-4 mt-5">
+        <h1 class="font-bold text-3xl">E_Builds Dictionary App</h1>
+        <form class="max-w-md flex gap-5 justify-center mt-5 mx-auto" id="searchform">
+            <label for="wordinput" class="sr-only">wordinput</label>
+            <input 
+            type="text"
+            class="rounded-lg text-gray-900 ring ring-1 ring-green-500 flex-1 p-2"
+            id="wordinput"
+            placeholder="Please enter a word to search"
+            >
+            <button class="rounded-xl bg-white text-teal-700 p-2 font-bold hover:bg-slate-700 hover:text-white hover:border"
+            type="submit">Search</button>
+        </form>
+    </header>
+    <main class="p-4 max-w-md mx-auto text-white">
+        <p class="text-center mb-4 min-h-6" id="statusmessage"></p>
+        <div class="bg-blue-100 rounded-2xl p-6 text-center">
+            <h2 class="text-gray-900 text-2xl font-bold" id="word"></h2>
+            <p class="text-sm text-gray-900  mb-4" id="definition"></p>   
+        </div>
+        <section class="grid grid-cols-2 gap-6 mt-4">
+            <div class="rounded-lg border p-4 text-center">  
+                <p class="text-sm">Part of Speech</p>
+                <p class="text-sm font-bold" id="partofspeech"></p>
+            </div>
+            <div class="rounded-lg border p-4 text-center">
+                <p class="text-sm">Sentence example</p>
+                <p class="text-sm font-bold" id="example"></p>
+                 
+            </div>
+            <div class="rounded-lg border p-4 text-center">
+                <p class="text-sm">Synonym</p>
+                <p class="text-sm font-bold" id="synonym"></p>
+            </div>
+            <div class="rounded-lg border p-4 text-center">
+                <p class="text-sm">Antonym</p>
+                <p class="text-sm font-bold" id="antonym"></p>
+            </div>
+        </section>
+    </main>
+    <script src="/index.js"></script>
+    
+</body>
+</html>
